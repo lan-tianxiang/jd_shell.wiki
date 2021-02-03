@@ -1,4 +1,5 @@
 # 总览
+`1`
+[[部署环境|Linux#部署环境]]
 
-1. * [[Linux系统|Linux]]
-1. * [[安卓|Android]]
+[[安卓|Android]]
