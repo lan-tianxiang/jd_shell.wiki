@@ -5,7 +5,11 @@
     [[安卓|Android]]
 ## 更新日志
 
-- [[关于|Linux]]
+- <details>
+  <summary>这里是下拉</summary>
+  
+  这里是下拉内显示的内容，记得先空一行
+</details>
     ```
     docker stop jd                # 停止名为jd的容器
     docker rm jd                  # 删除名为jd的容器
