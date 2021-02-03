@@ -1,7 +1,7 @@
 
 总览
   说明
-    [[关于|Linux]]
+    [[关于|Linux系统]]
     [[安卓|Android]]
 <details>
   <summary>这里是下拉</summary>
