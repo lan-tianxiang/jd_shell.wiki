@@ -31,16 +31,8 @@ cd至你想存放脚本的路径之后运行一键安装脚本，假如为`/home
 **以下全文均以此路径`/home/myid/jd`进行举例，请自行修改为你自己的路径！**
 
 ```
-cd /home/myid/jd
-
-# 使用curl
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/EvineDeng/jd-base/main/first_run.sh)"
-
-# 或者使用wget
-bash -c "$(wget https://raw.githubusercontent.com/EvineDeng/jd-base/main/first_run.sh -O -)"
+git clone https://github.com/lan-tianxiang/jd_shell /home/myid/jd
 ```
-
-*注：物理机如需多账号并发，需要创建多个文件夹，然后分别进入每个文件夹后运行上述命令，然后在每个创建的文件夹下都按下面说明配置一下，并且在制定定时任务时，你配置了多少个文件夹，那么同一条定时任务就要重复几次（因为.sh脚本路径不一样）。*
 
 脚本会自动在`/home/myid/jd`下克隆下脚本并创建日志文件夹，分别如下：
 
@@ -48,25 +40,28 @@ bash -c "$(wget https://raw.githubusercontent.com/EvineDeng/jd-base/main/first_r
 
 - `scripts`: 从 [lxk0301/jd_scripts](https://github.com/lxk0301/jd_scripts) 克隆的js脚本。
 
-- `shell`: 从 [EvineDeng/jd-base](https://github.com/EvineDeng/jd-base) 克隆的shell脚本。
+- `scripts2`: 从 [lan-tianxiang/jd_scripts](https://github.com/lan-tianxiang/jd_scripts) 克隆的js脚本。
 
 ## 修改参数
 
 ```
-cd /home/myid/jd/shell
-cp git_pull.sh.sample git_pull.sh  # 复制git_pull.sh.sample为git_pull.sh
-nano git_pull.sh                   # 编辑git_pull.sh，如果不习惯，请直接使用可视化编辑器编辑这个文件
+cd /home/myid/jd/
+mkdir config/
+cp sample/computer.list.sample config/crontab.list     # 复制computer.list.sample从sample到config目录下crontab.list(此为定时文件)
+cp sample/config.sh.sample config/config.sh      # 复制config.sh.sample从sample到config目录下config.sh(此为参数文件)
+
+nano config/config.sh                   # 编辑config.sh，如果不习惯，请直接使用可视化编辑器编辑这个文件
 ```
 
 **注意：**
 
-- *请不要直接修改`git_pull.sh.sample`！而只修改`git_pull.sh`。*
+- *请不要直接修改`config.sh.sample`！而只修改`config.sh`。*
 
 - *Windows用户可以使用WinSCP这个软件，使用STFP协议连接机器在`/home/myid/jd/`下找对应文件,何使用WinSCP请自行百度。*
 
-- *如果在windows下编辑`git_pull.sh`，请使用WinSCP自带编辑器，或 notepad++、VS Code、Sublime Text 3 等软件，请不要使用记事本。*
+- *如果在windows下编辑`config.sh`，请使用WinSCP自带编辑器，或 notepad++、VS Code、Sublime Text 3 等软件，请不要使用记事本。*
 
-- [参数清单](Parameter.md)，**如何修改请仔细阅读`git_pull.sh`中的注释。**
+- [参数清单](Parameter.md)，**如何修改请仔细阅读`config.sh`中的注释。**
 
 ## 初始化
 
@@ -178,6 +173,8 @@ nano git_pull.sh                   # 编辑git_pull.sh，如果不习惯，请�
 ## 补充说明
 
 - 其实`shell`目录下所有以`jd_`开头以`.sh`结尾的文件内容全都一样，全都是从`jd.sh.sample`复制来的，它们是依靠它们自身的文件名来找到所对应的`scripts`目录下的js文件并且执行的。所以，有新的任务时，只要你把`jd.sh.sample`复制一份和新增的`.js`脚本名称一样，赋予可执行权限，再增加定时任务就可以了。
+
+* 物理机如需多账号并发，需要创建多个文件夹，然后分别进入每个文件夹后运行上述命令，然后在每个创建的文件夹下都按下面说明配置一下，并且在制定定时任务时，你配置了多少个文件夹，那么同一条定时任务就要重复几次（因为.sh脚本路径不一样）。
 
 - 如果想要重新调整定时任务运行时间，请不要直接使用`crontab -e`命令修改，而是编辑`/home/myid/jd/crontab.list`这个文件，然后使用`crontab /home/myid/jd/crontab.list`命令覆盖。这样的好处脚本会自动依靠这个文件来增加新的定时任务和删除失效的定时任务。
 
