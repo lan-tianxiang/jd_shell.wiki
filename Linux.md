@@ -50,7 +50,7 @@ bash -c "$(wget https://raw.githubusercontent.com/EvineDeng/jd-base/main/first_r
 
 - `shell`: 从 [EvineDeng/jd-base](https://github.com/EvineDeng/jd-base) 克隆的shell脚本。
 
-## 修改信息
+## 修改参数
 
 ```
 cd /home/myid/jd/shell
