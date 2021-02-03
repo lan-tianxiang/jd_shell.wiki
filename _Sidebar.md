@@ -9,9 +9,9 @@
      [自动删除旧日志](Linux#自动删除旧日志) \
      [补充说明](Linux#补充说明)
 - ## Android
-    [申明](Android#申明) 
+    [申明](Android#申明) \
     [准备工作](Android#准备工作) \
-    [安装依赖](Android#安装依赖) \
+    [安装依赖](Android#安装依赖) 
 - ## MacOS
      [部署环境](MacOS#部署环境) \
      [克隆脚本](MacOS#克隆脚本) \
