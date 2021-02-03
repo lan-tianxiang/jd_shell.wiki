@@ -5,7 +5,7 @@
     [[安卓|Android]]
 ## 更新日志
 
-- 2020-11-15：为保持跨平台兼容性，把`Docker`的`shell`也更换为`bash`，Docker用户需要删除原来的镜像重新部署方可正常使用。
+- [[关于|Linux]]
     ```
     docker stop jd                # 停止名为jd的容器
     docker rm jd                  # 删除名为jd的容器
