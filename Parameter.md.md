@@ -5,7 +5,7 @@
 - 定义Cookie
 
 格式范例：
-Cookie1="pt_key=AAJgGjNJNS-W8xsuNbIVa_JVIjkb1NJSA_o2UE8cLDcbe7vGpZf4UHNDW12DPMtT3CD6eBats;pt_pin=jd_6213697129;"
+Cookie1="pt_key=AAJgA9xRADC6SHjBcDi_vGpZf4UHND_W12DPMtT3CD6eBats;pt_pin=jd_6213697129;"
 
 ## 2. 进阶玩法
 
