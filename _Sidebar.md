@@ -1,6 +1,10 @@
 
 总览
-` 说明
-    1. [[关于|Linux]]
-    1. [[安卓|Android]]
-`
+  说明
+    [[关于|Linux]]
+    [[安卓|Android]]
+<details>
+  <summary>这里是下拉</summary>
+  
+  这里是下拉内显示的内容，记得先空一行
+</details>
