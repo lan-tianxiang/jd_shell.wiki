@@ -1,6 +1,6 @@
 # 导航
 
-- ## Armbian/OpenWrt/Debian/OpenMediaVault/Ubuntu/CentOS/Fedora/RedHat等Linux系统
+- ## Linux
     [部署环境](Linux#部署环境) \
     [克隆脚本](Linux#部署环境) \
     [修改参数](Linux#部署环境) \
