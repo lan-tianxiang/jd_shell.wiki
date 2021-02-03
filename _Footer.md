@@ -1,14 +1,13 @@
 ## 教程
 
-根据不同的运行环境，选择合适的方法进行安装
 
 - [Armbian/OpenWrt/Debian/OpenMediaVault/Ubuntu/CentOS/Fedora/RedHat等Linux系统](Linux)
 
-- [Android](Readme/Android.md)
+- [Android](Readme/Android)
 
-- [MacOS](Readme/MacOS.md)
+- [MacOS](Readme/MacOS)
 
-- [Docker](Readme/Docker.md)
+- [Docker](Readme/Docker)
 
 
 [![Stargazers over time](https://starchart.cc/lan-tianxiang/jd_shell.svg)](https://starchart.cc/lan-tianxiang/jd_shell)
