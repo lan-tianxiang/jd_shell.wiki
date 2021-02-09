@@ -1,4 +1,4 @@
-![Anurag’s github stats](https://github-readme-stats.vercel.app/api?username=nzw9314&show_icons=true&theme=merko)
+![Anurag’s github stats](https://github-readme-stats.vercel.app/api?username=lan-tianxiang&show_icons=true&theme=merko)
 ## 请根据右侧导航栏中的步骤信息进行安装
 
 
