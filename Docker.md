@@ -4,7 +4,7 @@
     ```
     docker stop jd                # 停止名为jd的容器
     docker rm jd                  # 删除名为jd的容器
-    docker rmi evinedeng/jd-base  # 删除名为evinedeng/jd-base的镜像
+    docker rmi lan-tianxiang/jd_shell  # 删除名为evinedeng/jd-base的镜像
     ```
     无需重新配置，直接按原来的`docker run`命令重新部署即可恢复原有内容。
 
@@ -15,11 +15,11 @@
 安装好docker([中文教程](https://mirrors.bfsu.edu.cn/help/docker-ce/))，然后在ssh工具中创建容器：
 
 ```
-docker run -dit \
-  -v /Host主机上的目录/:/root `#冒号左边请更改为你docker所在主机上的原始路径` \
-  --name jd \
-  --restart unless-stopped \
-  evinedeng/jd-base:latest
+docker run -dit
+  -v /Host主机上的目录/:/root #冒号左边请更改为你docker所在主机上的原始路径
+  --name jd
+  --restart unless-stopped
+  lan-tianxiang/jd_shell:latest
 ```
 
 *注1：只有这里是五行一起复制粘贴的，下面其他的地方均是一行一行复制粘贴。*
@@ -80,15 +80,16 @@ docker run -d \
 
 ## 修改信息
 
-1. 复制`git_pull.sh.sample`为`git_pull.sh`:
+1. 复制`config.sh.sample`为`config.sh`:
 
     ```
-    cp /root/shell/git_pull.sh.sample /root/shell/git_pull.sh  # 
+    mkdir config
+    cp /root/sample/config.sh.sample /root/config/config.sh
     ```
 
-2. 编辑`git_pull.sh`，容器中中文为乱码，建议Windows用户使用WinSCP工具，以SFTP协议连接机器，前往部署容器时运行的 `-v /Host主机上的目录/:/root` 这个命令中冒号左边的路径下面去找，如何使用WinSCP请自行百度。可定义内容清单：[parameter_change](Parameter.md)
+2. 编辑`config.sh`，容器中中文为乱码，建议Windows用户使用WinSCP工具，以SFTP协议连接机器，前往部署容器时运行的 `-v /Host主机上的目录/:/root` 这个命令中冒号左边的路径下面去找，如何使用WinSCP请自行百度。可定义内容清单：[parameter_change](Parameter.md)
 
-    - *注1：如果在windows下编辑`git_pull.sh`，请使用WinSCP自带编辑器，或 notepad++、VS Code、Sublime Text 3等软件，请不要使用记事本。*
+    - *注1：如果在windows下编辑`config.sh`，请使用WinSCP自带编辑器，或 notepad++、VS Code、Sublime Text 3等软件，请不要使用记事本。*
 
     - *注2：如何修改请仔细阅读文件中的注释部分。*
 
@@ -96,7 +97,7 @@ docker run -d \
 
 ## 初始化
 
-**在编辑好git_pull.sh这个文件后，请务必手动运行一次git_pull.sh，不仅是为检查错误，也是为了运行一次`npm install`用以安装js指定的依赖。**
+**在编辑好config.sh这个文件后，请务必手动运行一次git_pull.sh，不仅是为检查错误，也是为了运行一次`npm install`用以安装js指定的依赖。**
 
 1. 完成所有信息修改以后，先检查一下git_pull.sh能否正常运行。
 
@@ -136,62 +137,34 @@ docker run -d \
 1. 复制一份`crontab.list`到`/root`目录下。
 
     ```
-    cp /root/shell/crontab.list.sample /root/crontab.list
+    cp /root/sample/docker.list.sample /root/config/crontab.list
     ```
 
-2. 按修改`git_pull.sh`的方法修改`crontab.list`。
+2. 按修改`config.sh`的方法修改`crontab.list`。
 
 3. 添加定时任务。
 
     ```
-    crontab /root/crontab.list
+    crontab /root/config/crontab.list
     ```
 
 **说明：**
 
-- `crontab.list`这个文件必须存放在`/root`下，其他地方会影响后续脚本运行。
+- `crontab.list`这个文件必须存放在`/root/config`下，其他地方会影响后续脚本运行。
 
 - `/root/log/crond.log`可查看定时任务的运行情况。
 
-- 第一条定时任务`/root/shell/git_pull.sh`会自动更新js脚本和shell脚本，并完成Cookie、互助码等信息修改，这个任务本身的日志会存在`/root/log/git_pull.log`中。更新过程不会覆盖掉你已经修改好的`git_pull.sh`文件。
+- 第一条定时任务`/root/git_pull.sh`会自动更新js脚本和shell脚本，并完成Cookie、互助码等信息修改，这个任务本身的日志会存在`/root/log/git_pull.log`中。更新过程不会覆盖掉你已经修改好的`git_pull.sh`文件。
 
-- 第二条定时任务`/root/shell/rm_log.sh`用来自动删除旧的js脚本日志，如果你未按下一节`自动删除旧日志`中操作的话，这条定时任务不会生效。
-
-- 当`git_pull.sh`中的`AutoAddCron`设置为`false`时（不自动增加新的定时任务），如何手动添加新增js脚本的定时任务：
-
-    1. 检查有没有新增脚本：
-        ```
-        cat /root/log/js-add.list
-        ```
-    2. 如果上一条命令不为空说明有新的定时任务待添加，把内容记下来，比如有个新增的任务叫为`jd_test`，那么就运行以下命令:
-        ```
-        cp /root/shell/jd.sh.sample /root/shell/jd_test.sh
-        ```
-    3. 再次提醒不要忘记赋予可执行权限：
-        ```
-        chmod +x /root/shell/jd_test.sh
-        ```
-    4. 编辑crontab.list，并添加进crontab
-        ```
-        nano /root/crontab.list
-        crontab /root/crontab.list
-        ```
+- 第二条定时任务`/root/rm_log.sh`用来自动删除旧的js脚本日志，如果你未按下一节`自动删除旧日志`中操作的话，这条定时任务不会生效。
 
 ## 自动删除旧日志
 
 单个日志虽然小，但如果长期运行的话，日志也会占用大量空间，如需要自动删除，请按以下流程操作：
 
-1. 复制一份rm_log.sh，并赋予可执行权限：
+1. 该脚本在运行时默认删除`30天`以前的日志，如果需要设置为其他天数，请修改config.sh脚本中的`HowManyDays`。
 
-    ```
-    cd /root/shell
-    cp rm_log.sh.sample rm_log.sh
-    chmod +x rm_log.sh
-    ```
-
-2. 该脚本在运行时默认删除`30天`以前的日志，如果需要设置为其他天数，请修改脚本中的`HowManyDays`。
-
-3. 按`定时任务`部分的说明修改定时任务。
+2. 按`定时任务`部分的说明修改定时任务。
 
 ## 退出容器
 
@@ -203,23 +176,20 @@ exit
 
 ## 补充说明
 
-- 其实`shell`目录下所有以`jd_`开头以`.sh`结尾的文件内容全都一样，全都是从`jd.sh.sample`复制来的，它们是依靠它们自身的文件名来找到所对应的`scripts`目录下的js文件并且执行的。所以，有新的任务时，只要你把`jd.sh.sample`复制一份和新增的`.js`脚本名称一样，赋予可执行权限，再增加定时任务就可以了。
+- 本程序是依靠它们自身的文件名来找到所对应的`scripts`目录下的js文件并且执行的。
 
-- 如果想要重新调整定时任务运行时间，请不要直接使用`crontab -e`命令修改，而是编辑`/root/crontab.list`这个文件，然后使用`crontab /root/crontab.list`命令覆盖。这样的好处只要你没有删除容器映射目录`/root`在Host主机上的原始文件夹，重建容器时任务就不丢失，并且，如果重建容器，容器还将在启动时自动从`/root/crontab.list`中恢复定时任务。
+- 如果想要重新调整定时任务运行时间，请不要直接使用`crontab -e`命令修改，而是编辑`/root/config/crontab.list`这个文件，然后使用`crontab /root/config/crontab.list`命令覆盖。这样的好处只要你没有删除容器映射目录`/root`在Host主机上的原始文件夹，重建容器时任务就不丢失，并且，如果重建容器，容器还将在启动时自动从`/root/config/crontab.list`中恢复定时任务。
 
 - 如果shell脚本有更新，需要你手动复制一份`git_pull.sh.sample`，并重新修改必须的信息，然后命名为`git_pull.sh`，流程如下：
     ```
-    cd /root/shell
-    cp git_pull.sh.sample git_pull_2.sh
+    cd /root
+    cp sample/config.sh.sample config/config.sh
 
-    # 然后修改git_pull_2.sh，也可使用其他可视化工具修改
-    nano git_pull_2.sh
-
-    # 修改好后，替换旧的git_pull.sh
-    mv git_pull_2.sh git_pull.sh
+    # 然后修改config.sh，也可使用其他可视化工具修改
+    nano config.sh
 
     # 不要忘记赋予修改后的.sh脚本可执行权限
-    chmod +x git_pull.sh
+    chmod +x config.sh
     ```
 
 - 如有帮助到你，请点亮 star 。
