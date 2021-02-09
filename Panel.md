@@ -4,4 +4,4 @@
 <a href="url"><img src="http://github.com/lan-tianxiang/jd_shell/blob/v3/.github/textbook/Panel1.png?raw=true" align="center" height="580" width="1000" ></a>
 
 ## 请按下面步骤开启该功能
-`cd /home/myid/jd`        `进入所在目录`
+`cd /home/myid/jd  #进入所在目录`
