@@ -14,16 +14,7 @@
 
 ## 更新说明
 
-- 2020-11-15：在2020-11-15之前部署的Android设备，要么手动将`~/jd/shell`文件夹下所有的`.sh`文件的第一行内容从`#!/bin/sh`更改为`#!/bin/bash`，要么重新删除整个`~/jd`文件夹后重新按下面教程部署一下。经测试，原来的解释器`#!/bin/sh`在安卓下面无法正常运行定时任务，因此必须改为`#!/bin/bash`。
-    ```
-    cp ~/jd/shell/git_pull.sh ~/git_pull.sh   # 把原来的git_pull.sh复制到家目录下备份
-    rm -rf ~/jd/shell                         # 删除整个shell目录
-    ```
-    然后重新按下面`下载脚本`章节内容重新下载脚本部署以后，把git_pull.sh复制回去，并修改解释器
-    ```
-    cp ~/git_pull.sh ~/jd/shell/git_pull.sh
-    nano ~/jd/shell/git_pull.sh    # 将第一行内容从`#!/bin/sh`更改为`#!/bin/bash`，按Ctrl+O保存，Ctrl+X退出
-    ```
+- 2021-2-18 已经重写安卓Termux的教程部分并做了更新，90%以上的正常安卓手机都能够运行（配置达到Termux的安装要求即可）
 
 ## 准备工作
 
@@ -64,20 +55,12 @@ pkg install git perl nodejs-lts wget curl nano cronie
 
 - **脚本下载：**
 
-    1. 在家目录下创建一个用于存放脚本的文件夹：
-        ```
-        mkdir jd
-        ```
-    2. 进入刚创建好的文件夹：
-        ```
-        cd jd
-        ```
-    3. 一键克隆（可能需要科学上网条件）：
+    1. 一键克隆（可能需要科学上网条件）：
         ```
         git clone https://github.com/lan-tianxiang/jd_shell jd
         ```
 
-脚本会自动在`/home/myid/jd`下克隆下脚本并创建日志文件夹，分别如下：
+脚本会自动在`jd`下克隆下脚本并创建日志文件夹，分别如下：
 
 - `log`: 记录所有日志的文件夹，其中跑js脚本的日志会建立对应名称的子文件夹，并且js脚本日志会以`年-月-日-时-分-秒`的格式命名。
 
@@ -89,7 +72,7 @@ pkg install git perl nodejs-lts wget curl nano cronie
 ## 修改参数
 
 ```
-cd /jd
+cd ~/jd
 mkdir config/
 cp sample/computer.list.sample config/crontab.list     # 复制computer.list.sample从sample到config目录下crontab.list(此为定时文件)
 cp sample/config.sh.sample config/config.sh      # 复制config.sh.sample从sample到config目录下config.sh(此为参数文件)
