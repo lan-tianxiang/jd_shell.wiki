@@ -144,7 +144,7 @@ nano config/crontab.list                # 编辑crontab.list，内含详细的�
 
 * 物理机如需多账号并发，需要创建多个jd.sh，然后分别重命名后如`jd2.sh`后修改内里面config文件地址运行上述命令，然后也复制并重命名config下的config.sh都按下面说明配置一下，并且在制定定时任务时，你配置了多少个jd.sh，那么同一条定时任务就要重复几次（因为.sh脚本文件不一样）。
 
-- 如果想要重新调整定时任务运行时间，请不要直接使用`crontab -e`命令修改，而是编辑`/home/myid/jd/crontab.list`这个文件，然后使用`crontab /home/myid/jd/crontab.list`命令覆盖。这样的好处脚本会自动依靠这个文件来增加新的定时任务和删除失效的定时任务。
+- 如果想要重新调整定时任务运行时间，请不要直接使用`crontab -e`命令修改，而是编辑`/home/myid/jd/config/crontab.list`这个文件，然后使用`crontab /home/myid/jd/config/crontab.list`命令覆盖。这样的好处脚本会自动依靠这个文件来增加新的定时任务和删除失效的定时任务。
 
 - 如果shell脚本有更新，需要你手动复制一份`config.sh.sample`，并重新修改必须的信息，然后命名为`config.sh`，流程如下（以docker为例）：
     ```
