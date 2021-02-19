@@ -6,7 +6,7 @@
     ```
     docker stop jd                # 停止名为jd的容器
     docker rm jd                  # 删除名为jd的容器
-    docker rmi lan-tianxiang/jd_shell  # 删除名为evinedeng/jd-base的镜像
+    docker rmi lan-tianxiang/jd_shell  # 删除名为lan-tianxiang/jd_shell的镜像
     ```
     无需重新配置，直接按原来的`docker run`命令重新部署即可恢复原有内容。
 
