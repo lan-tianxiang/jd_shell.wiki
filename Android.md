@@ -74,7 +74,7 @@ pkg install git perl nodejs-lts wget curl nano cronie
 ```
 cd ~/jd
 mkdir config/
-cp sample/computer.list.sample config/crontab.list     # 复制computer.list.sample从sample到config目录下crontab.list(此为定时文件)
+cp sample/termux.list.sample config/crontab.list     # 复制computer.list.sample从sample到config目录下crontab.list(此为定时文件)
 cp sample/config.sh.sample config/config.sh      # 复制config.sh.sample从sample到config目录下config.sh(此为参数文件)
 
 nano config/config.sh                   # 编辑config.sh，内含详细的注释.如果不习惯，请直接使用可视化编辑器编辑这个文件
