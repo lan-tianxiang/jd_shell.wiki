@@ -6,7 +6,7 @@
     ```
 - CentOS/RedHat/Fedora等红帽系
     ```
-    yum update && yum install git wget curl perl
+    yum update && yum install git wget curl perl nodejs
     ```
     如果安装源中有nodejs和npm，也安装好，否则请访问 [Node.js官网](https://nodejs.org/zh-cn/download/) 或者 [nodesource@github](https://github.com/nodesource/distributions) 查看如何安装。
 
