@@ -1,4 +1,4 @@
-## 部署环境
+## 部署环境（安装依赖）
 
 - debian/ubuntu/armbian/OpenMediaVault，以及其他debian系：
     ```
@@ -20,6 +20,9 @@
 
 *注2：如果是按以上命令安装成功，那应该没问题。如果是nvm安装的或其他方式安装的，请确保安装后的命令在 PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" 中，如不在，请参考[#21](https://github.com/EvineDeng/jd-base/issues/21)修改。*
 
+
+
+## =================单步安装教程（推荐使用一键脚本）====================
 ## 克隆脚本
 
 cd至你想存放脚本的路径之后运行一键安装脚本，假如为`/home/myid/jd`，那么：
