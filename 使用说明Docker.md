@@ -1,4 +1,3 @@
-## Docker
 __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的支持是我最大的动力，方便分享给更多的朋友吗？__
 
 ***
@@ -153,7 +152,7 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
 ㅤ
 ## 四、更新教程
 #### 1. 更新 `一键更新` 脚本：
-    docker exec -it jd wget https://gitee.com/SuperManito/JD-FreeFuck/raw/source/git_pull.sh -O git_pull.sh
+    docker exec -it jd bash git_pull.sh
 #### 2. 更新 `配置文件` ：
 - 备份当前配置文件
 
@@ -168,7 +167,7 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
       docker exec -it jd /bin/bash
 - 执行修复与升级脚本
 
-      bash <(curl -sSL https://gitee.com/SuperManito/JD-FreeFuck/raw/main/update.sh)
+      bash <(curl -sSL https://raw.githubusercontent.com/lan-tianxiang/jd_shell/v3/repair.sh)
 - 退出容器
 
       exit
