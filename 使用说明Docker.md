@@ -15,9 +15,6 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
 #### 2. 手动运行一键脚本开始您的薅羊毛行为：
     #进入容器
     docker exec -it jd /bin/bash
-
-    #执行一键脚本
-    source run_all.sh 或 . run_all.sh
     
     #退出容器
     exit
