@@ -4,10 +4,10 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
 
 # 关于 Linux 版本的《使用与更新》教程
 ## 修订日期：2021 年 3 月 20 日
-ㅤ
+#以下例子的目录都假定为/home/jd  ！！！
 ## 一、基础使用教程
 #### 1. 进入项目安装目录：
-    cd /opt/jd
+    cd /home/jd
 > _注意：1. 进入项目安装目录内才能正常执行下面教程中的命令，部分命令不能在项目目录外执行。_\
 > _ㅤㅤㅤ2. 例如不懂 Linux 的朋友经常会遇到 `No such file or directory` 这个报错。_
 #### 2. 一键更新脚本：
@@ -110,22 +110,22 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
 ㅤ
 ## 三、控制面板教程
 #### 1. 手动启用控制面板：
-    pm2 start panel/ecosystem.config.js
+    pm2 start panel/service.js
 > _注意：在某些环境下当系统重启导致控制面板无法访问提示拒绝连接时可用此命令恢复使用。_
 #### 2. 手动关闭控制面板：
-    pm2 stop panel/ecosystem.config.js
+    pm2 stop panel/service.js
 > _注意：`VPS` 平台用户关机前请先执行此命令手动停止控制面板，否则在仪表盘强制关机重启后可能会出现无法保存配置文件的问题。_
 #### 3. 重启控制面板：
-    pm2 restart panel/ecosystem.config.js
+    pm2 restart panel/service.js
 #### 4. 重置控制面板的用户名和密码：
     bash jd.sh resetpwd
 #### 5. 升级控制面板：
-    cd /opt/jd/panel
+    cd /home/jd/panel
     npm install || npm install --registry=https://registry.npm.taobao.org
-    cd /opt/jd
+
 > _注意：如果您更改了默认访问端口，那么在执行此命令后需要重新修改。_
 #### 6. 重新安装控制面板：
-    cd /opt/jd/panel
+    cd /home/jd/panel
     npm install || npm install --registry=https://registry.npm.taobao.org
     npm install -g pm2
     pm2 start ecosystem.config.js
@@ -136,7 +136,7 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
 ㅤ
 ## 四、更新教程
 #### 1. 更新 `一键更新` 脚本：
-    wget https://gitee.com/SuperManito/JD-FreeFuck/raw/source/git_pull.sh -O git_pull.sh
+     bash git_pull.sh
 #### 2. 更新 `配置文件` ：
 - 备份当前配置文件
 
@@ -148,10 +148,10 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
 #### 3. 修复与升级：
 - 进入项目安装目录
 
-      cd /opt/jd
+      cd /home/jd
 - 执行修复与升级脚本
 
-      bash <(curl -sSL https://gitee.com/SuperManito/JD-FreeFuck/raw/main/update.sh)
+      bash <(curl -sSL https://raw.githubusercontent.com/lan-tianxiang/jd_shell/v3/repair.sh)
 > _ㅤ注意：1. 此脚本适用于后期维护，当需要执行时会在项目通知，未经通知不要擅自执行，否则出现问题后果自负。_\
 > _ㅤㅤㅤㅤ2. 此外如果您修改了默认安装目录，请自行下载脚本并更改相关变量手动执行。_
 
@@ -161,7 +161,7 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
 ## 五、使用需知
 #### 1. 该项目文件以及一键脚本的默认安装目录为 `/opt/jd` 
 #### 2. 为了保证脚本的正常运行，请不要更改任何组件的位置以避免出现未知的错误
-#### 3.  `run_all.sh` 为一键执行所有活动脚本， `git_pull.sh` 为一键更新脚本
+#### 3.  `git_pull.sh` 为一键更新脚本
 #### 4. 手动执行 `run_all.sh` 脚本后无需守在电脑旁，会自动在最后运行挂机活动脚本
 #### 5. 执行 `run_all.sh` 脚本期间如果卡住，可按回车键尝试或通过命令 `Ctrl + Z/C` 跳过继续执行剩余活动脚本
 #### 6. 由于京东活动一直变化可能会出现无法参加活动、报错等正常现象，可手动更新活动脚本
