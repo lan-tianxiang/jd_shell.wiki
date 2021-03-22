@@ -20,8 +20,8 @@
 
 
 ##  2.使用说明(新)
-* [Linux](使用说明Linux#Linux) 
-* [Docker](使用说明Docker#Docker) 
+* [Linux](使用说明Linux) 
+* [Docker](使用说明Docker) 
 
 
 ##  3.功能页(持续更新)
