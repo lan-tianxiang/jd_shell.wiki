@@ -300,4 +300,18 @@ nano config/crontab.list                # 编辑crontab.list，内含详细的�
     git config --global pull.rebase true
     ```
 
+
+
+## 切记事项（必看！！）
+    ```
+    crond -ipP
+    ```
+    **请注意：每次重启手机或重启`Termux`后需要重新输入上述命令。**
+
+    如果输入上述命令后显示类似以下内容的错误，那么表示cronie已经启动好了，无需再次启动：
+    ```
+    crond: can't lock /data/data/com.termux/files/usr/var/run/crond.pid, otherpid may be 3087: Try again
+    ```
+
+
 - 如有帮助到你，请点亮 star 。
