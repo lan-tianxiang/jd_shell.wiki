@@ -7,7 +7,8 @@
 - ### Android
     [申明](Android#申明) \
     [准备工作](Android#准备工作) \
-    [安装依赖](Android#安装依赖) 
+    [安装依赖](Android#安装依赖) \
+    [切记事项（必看！！）](Android#切记事项（必看！！）) 
 
 - ### MacOS
     [部署环境](MacOS#部署环境) \
