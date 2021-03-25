@@ -110,13 +110,13 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
 ㅤ
 ## 三、控制面板教程
 #### 1. 手动启用控制面板：
-    pm2 start panel/service.js
+    pm2 start panel/server.js
 > _注意：在某些环境下当系统重启导致控制面板无法访问提示拒绝连接时可用此命令恢复使用。_
 #### 2. 手动关闭控制面板：
-    pm2 stop panel/service.js
+    pm2 stop panel/server.js
 > _注意：`VPS` 平台用户关机前请先执行此命令手动停止控制面板，否则在仪表盘强制关机重启后可能会出现无法保存配置文件的问题。_
 #### 3. 重启控制面板：
-    pm2 restart panel/service.js
+    pm2 restart panel/server.js
 #### 4. 重置控制面板的用户名和密码：
     bash jd.sh resetpwd
 #### 5. 升级控制面板：
