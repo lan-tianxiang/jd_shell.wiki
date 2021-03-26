@@ -151,7 +151,7 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
       cd /home/jd
 - 执行修复与升级脚本
 
-      bash <(curl -sSL https://raw.githubusercontent.com/lan-tianxiang/jd_shell/v3/repair.sh)
+      bash repair.sh
 > _ㅤ注意：1. 此脚本适用于脚本出现异常，无法更新，出现未知错误时运行。不会清除账号以及配置数据，请放心使用！！ _\
 
 ***
