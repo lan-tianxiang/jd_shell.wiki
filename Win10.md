@@ -27,7 +27,7 @@ wget -q https://gitee.com/highdimen/jd_shell/raw/v3/install_scripts/linux_instal
 <img width="600px" src="https://user-images.githubusercontent.com/42911023/112751658-aacf2000-9001-11eb-8d46-55170e90b6e1.png" alt="GitHub Readme Stats" />
 
 选择选项1即可！！！
-若提示没有安装wget,则请先安装wget
+
 
 ## 切记事项（必看！！）
 由于win10安装的Ubuntu有些许不同，所以和安卓类似，每次重启电脑时必须输入
