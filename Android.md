@@ -22,7 +22,7 @@
 ```
 termux-change-repo #在图形界面引导下,直接触摸选择Tsinghua（清华源）
 ```
-- 2.2切换国内安装源
+- 2.2输入一键安装脚本
 ```
 wget -q https://gitee.com/highdimen/jd_shell/raw/v3/install_scripts/linux_install_jd.sh -O linux_install_jd.sh && chmod +x linux_install_jd.sh && bash linux_install_jd.sh
 ```
