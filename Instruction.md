@@ -2,12 +2,21 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
 
 ***
 
-# 关于 Linux 版本的《使用与更新》教程
-## 修订日期：2021 年 3 月 20 日
-#以下例子的目录都假定为/home/jd  ！！！
+# 关于 JD_SHELL 的《使用与更新》教程
+## 修订日期：2021 年 3 月 28 日
+以下例子的目录都假定为`/root/jd`  ！！
+
+#### `docker`较特殊，输入以下教程的命令前，必须先进入容器！
+#### 1. 进入容器：
+    docker exec -it jd /bin/bash
+####    退出容器：
+    exit
+
+
+
 ## 一、基础使用教程
 #### 1. 进入项目安装目录：
-    cd /home/jd
+    cd /root/jd
 > _注意：1. 进入项目安装目录内才能正常执行下面教程中的命令，部分命令不能在项目目录外执行。_\
 > _ㅤㅤㅤ2. 例如不懂 Linux 的朋友经常会遇到 `No such file or directory` 这个报错。_
 #### 2. 一键更新脚本：
@@ -35,9 +44,9 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
 > _ㅤㅤㅤㅤ2. 如果您想更换同步的地址链接自行修改配置文件中的相关变量。_
 
 > ㅤ如果您想推荐某位作者的第三方活动脚本并将它加入到本项目自定义脚本中，您可以在 Issues 专题下方留言。
-#### 5. 查看帮助文档：
-    cat course/linux.md
-> _注意：此文档为《使用与更新》教程，即当前页面内容，跟随项目同步更新。_
+#### 5. 查看部分命令：
+    bash jd.sh
+
 
 ***
 
@@ -48,59 +57,10 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
 #### 2. 格式化导出互助码：
     bash export_sharecodes.sh
 > _注意：其原理是从各个活动脚本的日志中获取，只有运行完所有活动脚本后才可使用。_
-#### 3. 配置互助码与相互助力：
-> 填法示例：
-> 
-> ################################## 1. 定义东东农场互助（选填） ##################################
-> 
-> MyFruit1="xxxxxxxxxxxxxxxxxxxxxxxxx"\
-> MyFruit2="xxxxxxxxxxxxxxxxxxxxxxxxx"\
-> MyFruit3=""\
-> MyFruit4=""\
-> MyFruit5=""\
-> MyFruit6=""\
-> MyFruitA=""\
-> MyFruitB=""
-> 
-> ForOtherFruit1="${MyFruit1}@${MyFruit2}@${MyFruit3}@${MyFruit4}@${MyFruit5}@${MyFruit6}"
-> ForOtherFruit2="${MyFruit1}@${MyFruit2}@${MyFruit3}@${MyFruit4}@${MyFruit5}@${MyFruit6}"\
-> ForOtherFruit3=""\
-> ForOtherFruit4=""\
-> ForOtherFruit5=""\
-> ForOtherFruit6=""
-> 
-> ################################## 2. 定义东东萌宠互助（选填） ##################################
-> 
-> MyPet1="xxxxxxxxxxxxxxxxxxxxxxxxx"\
-> MyPet2="xxxxxxxxxxxxxxxxxxxxxxxxx"\
-> MyPet3="xxxxxxxxxxxxxxxxxxxxxxxxx"\
-> MyPet4="xxxxxxxxxxxxxxxxxxxxxxxxx"\
-> MyPet5="xxxxxxxxxxxxxxxxxxxxxxxxx"\
-> MyPet6="xxxxxxxxxxxxxxxxxxxxxxxxx"\
-> MyPet7="xxxxxxxxxxxxxxxxxxxxxxxxx"\
-> MyPet8="xxxxxxxxxxxxxxxxxxxxxxxxx"\
-> MyPetA=""\
-> MyPetB=""
-> 
-> ForOtherPet1="${MyPet1}@${MyPet2}@${MyPet3}@${MyPet4}@${MyPet5}@${MyPet6}@${MyPet7}@${MyPet8}"
-> ForOtherPet2="${MyPet1}@${MyPet2}@${MyPet3}@${MyPet4}@${MyPet5}@${MyPet6}@${MyPet7}@${MyPet8}"
-> ForOtherPet3="${MyPet1}@${MyPet2}@${MyPet3}@${MyPet4}@${MyPet5}@${MyPet6}@${MyPet7}@${MyPet8}"
-> ForOtherPet4="${MyPet1}@${MyPet2}@${MyPet3}@${MyPet4}@${MyPet5}@${MyPet6}@${MyPet7}@${MyPet8}"
-> ForOtherPet5="${MyPet1}@${MyPet2}@${MyPet3}@${MyPet4}@${MyPet5}@${MyPet6}@${MyPet7}@${MyPet8}"
-> ForOtherPet6="${MyPet1}@${MyPet2}@${MyPet3}@${MyPet4}@${MyPet5}@${MyPet6}@${MyPet7}@${MyPet8}"
-> ForOtherPet7="${MyPet1}@${MyPet2}@${MyPet3}@${MyPet4}@${MyPet5}@${MyPet6}@${MyPet7}@${MyPet8}"
-> ForOtherPet8="${MyPet1}@${MyPet2}@${MyPet3}@${MyPet4}@${MyPet5}@${MyPet6}@${MyPet7}@${MyPet8}"
-#### 4. 启动/重启后台运行挂机活动脚本程序：
+#### 3. 启动/重启后台运行挂机活动脚本程序：
     bash jd.sh hangup
 > _注意：当有新的账号添加后必须重启此程序，否则此程序将继续执行之前配置文件中的账号。_
-#### 5. 停止后台运行挂机活动脚本程序：
-    pm2 stop jd_crazy_joy_coin
-#### 6. 导入并使用第三方活动脚本：
-    1. 将脚本放置在该项目 scripts 子目录下
-    2. 然后通过命令 bash jd.sh xxx now 运行
-    3. 如果您想将第三方脚本加入到 run_all.sh 一键脚本中可将脚本名改为"jd_"开头即可
-> _注意：导入的第三方活动脚本不会随项目本身活动脚本的更新而删除。_
-#### 7. 删除活动运行日志：
+#### 4. 删除活动运行日志：
     bash rm_log.sh 
 > _注意：默认删除 `7天` 以上的日志文件，可以通过配置文件中的相关变量更改默认时间值。_
 
@@ -110,26 +70,15 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
 ㅤ
 ## 三、控制面板教程
 #### 1. 手动启用控制面板：
-    pm2 start panel/server.js
-> _注意：在某些环境下当系统重启导致控制面板无法访问提示拒绝连接时可用此命令恢复使用。_
+    bash jd.sh panelinit &
 #### 2. 手动关闭控制面板：
-    pm2 stop panel/server.js
-> _注意：`VPS` 平台用户关机前请先执行此命令手动停止控制面板，否则在仪表盘强制关机重启后可能会出现无法保存配置文件的问题。_
-#### 3. 重启控制面板：
-    pm2 restart panel/server.js
-#### 4. 重置控制面板的用户名和密码：
+    pkill -9 node
+#### 3. 重置控制面板的用户名和密码：
     bash jd.sh resetpwd
-#### 5. 升级控制面板：
+#### 4. 更新控制面板（无特殊通知，无须使用）：
     cd /home/jd/panel
     npm install || npm install --registry=https://registry.npm.taobao.org
-
 > _注意：如果您更改了默认访问端口，那么在执行此命令后需要重新修改。_
-#### 6. 重新安装控制面板：
-    cd /home/jd/panel
-    npm install || npm install --registry=https://registry.npm.taobao.org
-    npm install -g pm2
-    pm2 start ecosystem.config.js
-> _注意：此命令适用于在脚本部署过程中安装失败时使用。_
 
 ***
 
@@ -158,7 +107,7 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
 
 ㅤ
 ## 五、使用需知
-#### 1. 该项目文件以及一键脚本的默认安装目录为 `/home/jd` 
+#### 1. 该项目文件以及一键脚本的默认安装目录为 `执行一键安装脚本的位置` 
 #### 2. 为了保证脚本的正常运行，请不要更改任何组件的位置以避免出现未知的错误
 #### 3.  `git_pull.sh` 为一键更新脚本
 #### 4. 手动执行 `run_all.sh` 脚本后无需守在电脑旁，会自动在最后运行挂机活动脚本
