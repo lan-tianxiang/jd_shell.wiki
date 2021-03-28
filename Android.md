@@ -6,6 +6,8 @@
 
 ## 更新说明
 
+- 2021-3-28 根据更新的架构，再次重写教程，小白级教程！！！！
+
 - 2021-2-18 已经重写安卓Termux的教程部分并做了更新，90%以上的正常安卓手机都能够运行（配置达到Termux的安装要求即可）
 
 
@@ -26,7 +28,7 @@ wget -q https://gitee.com/highdimen/jd_shell/raw/v3/install_scripts/linux_instal
 选择选项3，开始安装即可！！！
 
 针对`Termux`输入麻烦，多多使用`Tab`键自动补全是个好习惯。`termux-ohmyzsh`也是一个神器，启用后可以帮助输入。
-
+***
 ## 切记事项（必看！！）
     ```
     crond -ipP
