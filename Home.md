@@ -70,10 +70,9 @@
 - [Docker](https://github.com/lan-tianxiang/jd_shell/wiki/Docker)  🔻
 
 
-### 3. 修复或跨版本更新：
+### 修复或跨版本更新：
 - 进入项目安装目录
 
-      cd /home/jd
 - 执行修复与升级脚本
 
       bash repair.sh
