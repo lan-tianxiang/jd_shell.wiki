@@ -30,7 +30,7 @@ wget -q https://gitee.com/highdimen/jd_shell/raw/v3/install_scripts/linux_instal
 
 
 ## 切记事项（必看！！）
-由于win10安装的Ubuntu有些许不同，所以和安卓类似，每次重启电脑时必须输入
+由于win10安装的Ubuntu有些许不同，所以和安卓类似，每次重启系统后必须输入
 ```
 service cron start
 ```
