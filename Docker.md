@@ -14,6 +14,7 @@
 
 ## 安装流程
 1.输入一键安装脚本
+[![Docker Pulls](https://img.shields.io/docker/pulls/lantianxiang1/jd_shell?style=for-the-badge)](https://registry.hub.docker.com/r/lantianxiang1/jd_shell/tags?page=1&ordering=last_updated)
 ```shell
 wget -q https://gitee.com/highdimen/jd_shell/raw/v3/install_scripts/docker_install_jd.sh -O docker_install_jd.sh && chmod +x docker_install_jd.sh && bash docker_install_jd.sh
 ```
