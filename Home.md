@@ -8,18 +8,9 @@
  <p align="center">自动化一键完成Bean采集</p>
 </p>
   <p align="center">
-    <a href="https://github.com/lan-tianxiang/jd_shell/actions">
-      <img alt="Tests Passing" src="https://github.com/lan-tianxiang/jd_shell/workflows/DockerHub/badge.svg" />
-    </a>
-    <a href="https://codecov.io/gh/lan-tianxiang/jd_shell">
-      <img src="https://codecov.io/gh/lan-tianxiang/jd_shell/branch/master/graph/badge.svg" />
-    </a>
-    <a href="https://github.com/lan-tianxiang/jd_shell/issues">
-      <img alt="Issues" src="https://img.shields.io/github/issues/lan-tianxiang/jd_shell?color=0088ff" />
-    </a>
-    <a href="https://github.com/lan-tianxiang/jd_shell/pulls">
-      <img alt="GitHub pull requests" src="https://img.shields.io/github/issues-pr/lan-tianxiang/jd_shell?color=0088ff" />
-    </a>
+    <a href="https://github.com/lan-tianxiang/jd_shell/blob/master/LICENSE"><img alt="GitHub" src="https://img.shields.io/github/license/lan-tianxiang/jd_shell.svg?label=License&style=for-the-badge"></a>
+    <a href="https://github.com/lan-tianxiang/jd_shell/issues"><img alt="Issues" src="https://img.shields.io/github/issues/lan-tianxiang/jd_shell?color=0088ff&style=for-the-badge" /></a>
+    <a href="https://github.com/lan-tianxiang/jd_shell/stargazers"><img alt="GitHub" src="https://img.shields.io/github/stars/lan-tianxiang/jd_shell.svg?label=Stars&style=for-the-badge"></a>
     <br />
     <br />
     <a href="https://github.com/lan-tianxiang/">
@@ -49,7 +40,11 @@
     <br />
 </p>
 
-### ☣写这个项目是打算自用的，所以请大家不要传播。既然有幸看到了用就行，不许以任何形式通过贩卖京Bean,软件来非法获益。一旦发现后果自负！！☣
+#### ☣写这个项目是打算自用的，所以请大家不要传播。既然有幸看到了用就行，不许以任何形式通过贩卖京Bean,软件来非法获益。一旦发现后果自负！！☣
+- __2021/3/30 13:00 `For Docker重要通知`__
+修复Docker遗留的隐藏BUG，为了保持docker和linux修复脚本的一致，请所有使用`Docker`安装的用户删除容器后重新部署。
+- __2021/3/30 9:00 `通知`__
+ㅤ闷声发财哈各位，没必要搞得人人皆知！
 
 ## 适用于以下系统
 
@@ -57,7 +52,7 @@
 
 ## `Linux`
 
-- [debian/ubuntu/armbian/OpenMediaVault等debian系](https://github.com/lan-tianxiang/jd_shell/wiki/Linux)  🔻
+- [Debian/Ubuntu/Armbian/OpenMediaVault等Debian系](https://github.com/lan-tianxiang/jd_shell/wiki/Linux)  🔻
 
 - [CentOS/RedHat/Fedora等红帽系](https://github.com/lan-tianxiang/jd_shell/wiki/Linux)  🔻
 
@@ -65,10 +60,13 @@
 
 - [OpenWRT、MacOs等类UNIX系统](https://github.com/lan-tianxiang/jd_shell/wiki/Unix)  🔻
 
-## `Docker`
+## `Docker` <a href="https://github.com/lan-tianxiang/jd_shell/actions"><img alt="Docker Built" src="https://github.com/lan-tianxiang/jd_shell/workflows/Built_JD_Shell_To_Docker/badge.svg" /></a>
 
 - [Docker](https://github.com/lan-tianxiang/jd_shell/wiki/Docker)  🔻
 
+## `Windows10` 
+
+- [Win10安装 WSL Ubuntu](https://github.com/lan-tianxiang/jd_shell/wiki/Win10)  🔻
 
 ### 修复或跨版本更新：
 - 进入项目安装目录
@@ -82,13 +80,34 @@
 
 ### [WIKI](https://github.com/lan-tianxiang/jd_shell/wiki) 和各文件注释都含有大量教程，请自行翻阅❗❗
 
+<details>
+<summary> </summary>
+
+##### 小彩蛋
+
+##### 默认隐藏，欢迎加入交流
+<!--
+好家伙！！
+TG群：t.me/jd_shell
+-->
+</details>
+
 ## 说明
 
 1. 即将推出远程面板功能，需安装数据库php等，非服务器的用户可以忽略
 
-## 更新日志
 
+## 更新日志
+<details>
+<summary> </summary>
+ 
 > 只记录大的更新，小修小改不记录。
+
+2021-03-30, 修复Docker遗留的隐藏BUG，保持docker和linux修复脚本的一致
+
+2021-03-29, 增加超时关闭，以防因网络等未知原因卡住而不断消耗系统资源（默认关闭）
+
+2021-03-28, 自动配置并填写助力码，在config最后的专区内，无需人工干预（默认关闭）
 
 2021-02-19，面板功能集成至jd.sh内，运行jd.sh会出现操作提示
 
@@ -97,3 +116,4 @@
 2020-01-21，增加shylocks/Loon脚本。
 
 2021-01-15，如果本机上安装了pm2，则挂机程序以pm2启动，否则以nohup启动。
+</details>
