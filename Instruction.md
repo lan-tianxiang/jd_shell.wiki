@@ -56,9 +56,9 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
     bash jd.sh paneloff
 #### 3. 查看控制面板状态：
     bash jd.sh panelinfo
-#### 3. 重置控制面板的用户名和密码：
+#### 4. 重置控制面板的用户名和密码：
     bash jd.sh resetpwd
-#### 4. 更新控制面板（无特殊通知，无须使用）：
+#### 5. 更新控制面板（无特殊通知，无须使用）：
     cd /home/jd/panel
     npm install || npm install --registry=https://registry.npm.taobao.org
 > _注意：如果您更改了默认访问端口，那么在执行此命令后需要重新修改。_
