@@ -51,9 +51,9 @@ __如果您觉得这个项目不错的话可以在右上角给颗⭐吗？您的
 ㅤ
 ## 三、控制面板教程
 #### 1. 手动启用控制面板：
-    bash jd.sh panelinit &
+    bash jd.sh panelon
 #### 2. 手动关闭控制面板：
-    pkill -9 node
+    bash jd.sh paneloff
 #### 3. 重置控制面板的用户名和密码：
     bash jd.sh resetpwd
 #### 4. 更新控制面板（无特殊通知，无须使用）：
