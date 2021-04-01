@@ -4,8 +4,8 @@
 
 <p align="center">
  <img width="100px" src="https://res.cloudinary.com/anuraghazra/image/upload/v1594908242/logo_ccswme.svg" align="center" alt="GitHub Readme Stats" />
- <h2 align="center">JD SHELL</h2>
- <p align="center">自动化一键完成Bean采集</p>
+ <h2 align="center">JS SHELL</h2>
+ <p align="center">自动化一键完成JS库管理</p>
 </p>
   <p align="center">
     <a href="https://github.com/lan-tianxiang/jd_shell/blob/master/LICENSE"><img alt="GitHub" src="https://img.shields.io/github/license/lan-tianxiang/jd_shell.svg?label=License&style=for-the-badge"></a>
@@ -40,11 +40,21 @@
     <br />
 </p>
 
-#### ☣写这个项目是打算自用的，所以请大家不要传播。既然有幸看到了用就行，不许以任何形式通过贩卖京Bean,软件来非法获益。一旦发现后果自负！！☣
-- __2021/3/30 13:00 `For Docker重要通知`__
-修复Docker遗留的隐藏BUG，为了保持docker和linux修复脚本的一致，请所有使用`Docker`安装的用户删除容器后重新部署。
-- __2021/3/30 9:00 `通知`__
-ㅤ闷声发财哈各位，没必要搞得人人皆知！
+##### ☣写这个项目是打算自用的，所以请大家不要传播。既然有幸看到了用就行，不许以任何形式通过贩卖京Bean,软件来非法获益。一旦发现后果自负！！☣
+
+### 通知
+- __2021/3/31 9:00 `Docker重要通知`__
+修复Docker遗留的隐藏BUG，为了保持docker和linux修复脚本的一致，请所有使用`Docker`重新安装一键脚本，选择删除已部署的镜像即可。
+
+- __2021/3/30 9:00 `长期`__
+ㅤ有好用的第三方脚本欢迎提交到https://github.com/lan-tianxiang/jd_scripts
+
+## 开发行程
+
+- __2021/4/5 12:00 `完成多账户并发运行任务功能`__
+- __2021/4/10 12:00 `对结构优化，减少执行文件`__
+- __2021/4/15 12:00 `不知道要更什么功能，你们来提！！！`__
+- __2021/4/15 12:00 `尚待继续！！！`__
 
 ## 适用于以下系统
 
@@ -78,7 +88,7 @@
 
 ***
 
-### [WIKI](https://github.com/lan-tianxiang/jd_shell/wiki) 和各文件注释都含有大量教程，请自行翻阅❗❗
+### [WIKI](https://github.com/lan-tianxiang/jd_shell/wiki/Instruction) 和各文件注释都含有大量教程，请自行翻阅❗❗
 
 <details>
 <summary> </summary>
@@ -89,12 +99,9 @@
 <!--
 好家伙！！
 TG群：t.me/jd_shell
+QQ群：967451175
 -->
 </details>
-
-## 说明
-
-1. 即将推出远程面板功能，需安装数据库php等，非服务器的用户可以忽略
 
 
 ## 更新日志
