@@ -24,13 +24,17 @@ apt install wget
 ```
 wget -q https://gitee.com/highdimen/jd_shell/raw/v3/install_scripts/linux_install_jd.sh -O linux_install_jd.sh && chmod +x linux_install_jd.sh && bash linux_install_jd.sh
 ```
+选择选项1即可！！！
+7.自动定时
+```
+chkconfig -level 35 crond on
+```
 <img width="600px" src="https://user-images.githubusercontent.com/42911023/112751658-aacf2000-9001-11eb-8d46-55170e90b6e1.png" alt="GitHub Readme Stats" />
 
-选择选项1即可！！！
 
 
 ## 切记事项（必看！！）
-由于win10安装的Ubuntu有些许不同，所以和安卓类似，每次重启系统后必须输入
+由于win10安装的Ubuntu有些许不同，所以和安卓类似，每次重启电脑时必须输入
 ```
 service cron start
 ```
