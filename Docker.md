@@ -11,7 +11,16 @@
 
 
 ## 安装流程
-1.输入一键安装脚本
+1.安装docker
+```
+curl -fsSL https://get.docker.com | bash -s docker --mirror Aliyun
+```
+2.将docker设为开机自启动
+```
+systemctl enable docker
+systemctl start docker
+```
+3.输入一键安装程序
 ```shell
 wget -q https://gitee.com/highdimen/jd_shell/raw/v3/install_scripts/docker_install_jd.sh -O docker_install_jd.sh && chmod +x docker_install_jd.sh && bash docker_install_jd.sh
 ```
