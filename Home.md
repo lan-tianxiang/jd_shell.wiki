@@ -92,7 +92,7 @@ A1版（较新） https://github.com/lan-tianxiang/js_tool
 
 - [OpenWRT、MacOs等类UNIX系统](https://github.com/lan-tianxiang/jd_shell/wiki/Unix)  🔻
 
-## `Docker` <a href="https://github.com/lan-tianxiang/jd_shell/actions"><img alt="Docker Built" src="https://github.com/lan-tianxiang/jd_shell/workflows/Built_JD_Shell_To_Docker/badge.svg" /></a>
+## `Docker` [![Docker Pulls](https://img.shields.io/docker/pulls/lantianxiang1/js_tool?style=for-the-badge)](https://registry.hub.docker.com/r/lantianxiang1/js_tool/tags?page=1&ordering=last_updated)
 
 - [Docker](https://github.com/lan-tianxiang/jd_shell/wiki/Docker)  🔻
 
